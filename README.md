@@ -41,7 +41,7 @@
 | <img src="https://skillicons.dev/icons?i=ts,tailwind&theme=dark&perline=2" width="60px"> <br/> **ruang-tanya** | <img src="https://skillicons.dev/icons?i=nextjs,supabase&theme=dark&perline=2" width="60px"> <br/> **QuickWallet - Finance App** |
 | :--- | :--- |
 | > 🔹 **Ruang Tanya** <br/> > Web tanya jawab interaktif untuk presentasi kelas: avatar, dukungan, reaksi, layar presentasi, jawaban AI, dan rekap Word. | > 🔹 **Dashboard Finansial Modern.** <br/> > Tracking pengeluaran realtime, konversi mata uang, dan budget alerts. UI Minimalis & Cepat. |
-| <div align="center"><a href="#"><img src="https://img.shields.io/badge/View_Project-3b82f6?style=for-the-badge&logo=github&logoColor=white" height="28"/></a></div> | <div align="center"><a href="#"><img src="https://img.shields.io/badge/View_Project-7000ff?style=for-the-badge&logo=github&logoColor=white" height="28"/></a></div> |
+| <div align="center"><a href="https://github.com/XyRoHabibi/ruang-tanya.git"><img src="https://img.shields.io/badge/View_Project-3b82f6?style=for-the-badge&logo=github&logoColor=white" height="28"/></a></div> | <div align="center"><a href="#"><img src="https://img.shields.io/badge/View_Project-7000ff?style=for-the-badge&logo=github&logoColor=white" height="28"/></a></div> |
 
 </div>
 
